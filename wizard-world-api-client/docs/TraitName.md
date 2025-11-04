@@ -1,0 +1,28 @@
+# TraitName
+
+## Enum
+
+* `NONE` (value: `"None"`)
+* `COURAGE` (value: `"Courage"`)
+* `BRAVERY` (value: `"Bravery"`)
+* `DETERMINATION` (value: `"Determination"`)
+* `DARING` (value: `"Daring"`)
+* `NERVE` (value: `"Nerve"`)
+* `CHIVALARY` (value: `"Chivalary"`)
+* `HARDWORKING` (value: `"Hardworking"`)
+* `PATIENCE` (value: `"Patience"`)
+* `FAIRNESS` (value: `"Fairness"`)
+* `JUST` (value: `"Just"`)
+* `LOYALTY` (value: `"Loyalty"`)
+* `MODESTY` (value: `"Modesty"`)
+* `WIT` (value: `"Wit"`)
+* `LEARNING` (value: `"Learning"`)
+* `WISDOM` (value: `"Wisdom"`)
+* `ACCEPTANCE` (value: `"Acceptance"`)
+* `INTELIGENCE` (value: `"Inteligence"`)
+* `CREATIVITY` (value: `"Creativity"`)
+* `RESOURCEFULNESS` (value: `"Resourcefulness"`)
+* `PRIDE` (value: `"Pride"`)
+* `CUNNING` (value: `"Cunning"`)
+* `AMBITION` (value: `"Ambition"`)
+* `SELFPRESERVATION` (value: `"Selfpreservation"`)

@@ -15,8 +15,9 @@ rem goto skipSwaggerCodegenDownload
 md wizard-world-api-client
 cd wizard-world-api-client
 curl -o wizard-world-api.swagger.json http://wizard-world-api.herokuapp.com/swagger/v1/swagger.json
-java -jar ..\swagger-codegen\swagger-codegen-cli.jar generate ^
+java -jar ..\swagger-codegen-cli.jar generate ^
 	-i wizard-world-api.swagger.json ^
 	-l java ^
 	-o .
 cd ..
+del .\swagger-codegen-cli.jar
